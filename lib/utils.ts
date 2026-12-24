@@ -39,8 +39,6 @@ export function getStatusColor(status: string): string {
     warning: "text-yellow-400",
     error: "text-red-400",
     normal: "text-green-400",
-    warning: "text-yellow-400",
-    error: "text-red-400",
     充足: "text-green-400",
     正常: "text-green-400",
     偏低: "text-yellow-400",
