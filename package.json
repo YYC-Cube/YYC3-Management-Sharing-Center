@@ -46,7 +46,7 @@
     "embla-carousel-react": "latest",
     "input-otp": "latest",
     "lucide-react": "^0.454.0",
-    "next": "15.5.28",
+    "next": "15.5.29",
     "next-themes": "latest",
     "react": "^19",
     "react-day-picker": "latest",
@@ -69,5 +69,13 @@
     "tailwindcss": "^4.1.9",
     "tw-animate-css": "1.3.3",
     "typescript": "^5"
+  },
+  "pnpm": {
+    "overrides": {
+      "es-toolkit@<1.53.1": "1.53.1",
+      "postcss@<8.5.23": "8.5.25",
+      "semver@>=7.0.0 <7.8.6": "7.8.6",
+      "tar@<8.0.2": "8.0.2"
+    }
   }
 }
