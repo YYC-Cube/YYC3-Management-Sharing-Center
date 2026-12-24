@@ -1,4 +1,27 @@
+<p align="center">
+  <img src="public/yyc3-family.png" alt="YYC³ Family" width="100%" />
+</p>
+
 # YanYu Cloud Sharing E-center
+<!-- yyc3:standard-badges -->
+<p align="center">
+  <a href="https://github.com/YYC-Cube/YYC3-Management-Sharing-Center/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/YYC-Cube/YYC3-Management-Sharing-Center/ci.yml?branch=main&style=flat-square&label=CI" alt="CI"></a>
+  <a href="https://github.com/YYC-Cube/YYC3-Management-Sharing-Center/actions/workflows/deploy-pages.yml"><img src="https://img.shields.io/github/actions/workflow/status/YYC-Cube/YYC3-Management-Sharing-Center/deploy-pages.yml?branch=main&style=flat-square&label=Pages" alt="Pages"></a>
+  <a href="https://sharing-center.yyc3.top"><img src="https://img.shields.io/badge/site-sharing-center.yyc3.top-00d4ff?style=flat-square&logo=githubpages&logoColor=white" alt="Live Site"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/YYC-Cube/YYC3-Management-Sharing-Center?style=flat-square" alt="License"></a>
+  <a href="https://github.com/YYC-Cube/YYC3-Management-Sharing-Center"><img src="https://img.shields.io/github/last-commit/YYC-Cube/YYC3-Management-Sharing-Center?style=flat-square" alt="Last Commit"></a>
+  <a href="https://github.com/YYC-Cube/YYC3-Management-Sharing-Center"><img src="https://img.shields.io/github/languages/top/YYC-Cube/YYC3-Management-Sharing-Center?style=flat-square" alt="Top Language"></a>
+  <a href="https://github.com/YYC-Cube/YYC3-Management-Sharing-Center"><img src="https://img.shields.io/github/repo-size/YYC-Cube/YYC3-Management-Sharing-Center?style=flat-square" alt="Repo Size"></a>
+  <a href="package.json"><img src="https://img.shields.io/badge/version-v0.1.0-blue?style=flat-square" alt="Version"></a>
+  <img src="https://img.shields.io/badge/Next.js%2015-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js 15">
+  <img src="https://img.shields.io/badge/React%2019-61DAFB?style=flat-square&logo=react&logoColor=white" alt="React 19">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/Tailwind%204-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind 4">
+  <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/contributions-welcome-orange?style=flat-square" alt="Contributing"></a>
+  <a href="CODE_OF_CONDUCT.md"><img src="https://img.shields.io/badge/code_of_conduct-v2.1-red?style=flat-square" alt="Code of Conduct"></a>
+  <a href="SECURITY.md"><img src="https://img.shields.io/badge/security-policy-blueviolet?style=flat-square" alt="Security"></a>
+</p>
+
 
 ## 项目简介
 
@@ -253,6 +276,40 @@ NEXT_PUBLIC_APP_NAME=YanYu Cloud Sharing E-center
 3. 提交更改
 4. 创建Pull Request
 
+<!-- yyc3:architecture -->
+## 🧭 图标可视化架构
+
+```text
+┌──────────────────────────────────────────────────────────────┐
+│  🧭 业务域页面层    app/{data-center,organization,efficiency,   │
+│                    customer-service,innovation,multi-service}  │
+├──────────────────────────────────────────────────────────────┤
+│  🎨 视图与设计系统  components/* · shadcn/ui · Tailwind 4 tokens │
+├──────────────────────────────────────────────────────────────┤
+│  🔌 数据与接口层    lib/api-client.ts · 模拟数据模型            │
+├──────────────────────────────────────────────────────────────┤
+│  🛠️ 交付与部署层    Next.js 15 build · CI build gate · Pages     │
+└──────────────────────────────────────────────────────────────┘
+```
+
+- **业务域**：`app/` 下按中心/效率/服务等域拆分页面。
+- **共享 UI**：`components/` + Tailwind 4 主题令牌。
+- **数据层**：`lib/api-client.ts` 当前为可替换的模拟 API 客户端。
+
+
+<!-- yyc3:dev-docs -->
+## 📚 开发文档
+
+| 文档 | 说明 |
+| --- | --- |
+| [00-项目现状审核报告](docs/yyc3-top-20261224/00-项目现状审核报告.md) | 基线、文档/CI/安全现状审核 |
+| [01-任务规划与节点目标](docs/yyc3-top-20261224/01-任务规划与节点目标.md) | 目标、节点与验收标准 |
+| [02-执行日志与进度跟踪](docs/yyc3-top-20261224/02-执行日志与进度跟踪.md) | 实施记录与验证证据 |
+| [03-总结文档与状态同步](docs/yyc3-top-20261224/03-总结文档与状态同步.md) | 交付总结、残留与交接 |
+
+社区规范：[贡献指南](CONTRIBUTING.md) · [行为准则](CODE_OF_CONDUCT.md) · [安全政策](SECURITY.md) · [许可证](LICENSE)
+
+
 ## 📄 许可证
 
 本项目采用 MIT 许可证 - 查看 [LICENSE](LICENSE) 文件了解详情
@@ -270,3 +327,10 @@ NEXT_PUBLIC_APP_NAME=YanYu Cloud Sharing E-center
 ---
 
 **Powered by YanYu Cloud Sharing E-center v2.0**
+
+---
+
+> ***YanYuCloudCube***
+> *言启象限 | 语枢未来*
+> *Words Initiate Quadrants, Language Serves as Core for Future*
+> *万象归元于云枢 | 深栈智启新纪元*
